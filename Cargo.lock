@@ -1368,6 +1368,176 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d05e27ee213611ffe7d6348b942e8f942b37114c00cc03cec254295a4a17852e"
 
 [[package]]
+name = "openstack-types-accelerator"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bd75c9599116c6a0eda68024dbf083e87a3bc2a1e9c876805bf61f0ae57286c9"
+dependencies = [
+ "openstack-types-core",
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-baremetal"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5dc7185522e683dc643b2a617f9fc91bcb9691d38eb93ae1c1d3264c52a4f2e6"
+dependencies = [
+ "openstack-types-core",
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-block-storage"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fc07226b791212c5282a7c9bac25548c4c18c8a25a0af4ab6ccd15ddc084e6fe"
+dependencies = [
+ "openstack-types-core",
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-compute"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8709b6203169ad4419f892c62876e0eb4e779889327d95d0893a520e25b79d1d"
+dependencies = [
+ "openstack-types-core",
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-container-infrastructure-management"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bc6fd12b309953b22dbc8352bf236f07962e72a2411c62689416d860aa51c837"
+dependencies = [
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-core"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bebc2b8dec1c1a93f320a7bac311ecee2f24a8ec1b7138f5f70a723a5e50c604"
+dependencies = [
+ "serde",
+]
+
+[[package]]
+name = "openstack-types-dns"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cd9f81fafc0c578cbfea5c4e6d761f6d74993d167b0e60e511515cd1502416e6"
+dependencies = [
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-identity"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "496bb9dfb84a23aca02f0f2a4087d757b40b1b127a1fca9f7df4090ce9f31dac"
+dependencies = [
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-image"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "895bb424af34dc2dab14d7b7e549911665b560deff694fb2bc15714659d7b181"
+dependencies = [
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-key-manager"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7c9b9c0cce742205352c5e11183cacf3859987e6f8deeb06b6204881793f60bf"
+dependencies = [
+ "openstack-types-core",
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-load-balancer"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fc1e53a75cd0f13fa1768b762b14149ad8d455dce005eb1535334c9b9fbe736f"
+dependencies = [
+ "openstack-types-core",
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-network"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "68c38dbd4e0e074f2166e9bc7b01bcbf4fd85998b9b7348a3cbb8228e2497d5d"
+dependencies = [
+ "openstack-types-core",
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-object-store"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b2ac17a73dd917f20284ce01fcc670cbb1d5567d81623c37b72db4f1f427ccb2"
+dependencies = [
+ "serde",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-placement"
+version = "0.24.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c92ea6406fa68b32a8efbe56c35d86c8812f411d7d722e9f8e1948e513a6e80d"
+dependencies = [
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
+name = "openstack-types-shared-file-system"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "61632976718a767b2fa2916b6dd6f29fe6c24f6737d3fecded96c41e65b6df1a"
+dependencies = [
+ "openstack-types-core",
+ "serde",
+ "serde_json",
+ "structable",
+]
+
+[[package]]
 name = "openstack_sdk"
 version = "0.21.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1407,11 +1577,24 @@ dependencies = [
 
 [[package]]
 name = "openstack_types"
-version = "0.21.3"
+version = "0.24.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "95fb0735b28209a12db85893cacc40ce20780ab630ec7a30dcb3313906465f24"
+checksum = "d67d70ec49311241cbfca18c43f86065ddefe2363917526ed2fa9574a3481561"
 dependencies = [
- "chrono",
+ "openstack-types-accelerator",
+ "openstack-types-baremetal",
+ "openstack-types-block-storage",
+ "openstack-types-compute",
+ "openstack-types-container-infrastructure-management",
+ "openstack-types-dns",
+ "openstack-types-identity",
+ "openstack-types-image",
+ "openstack-types-key-manager",
+ "openstack-types-load-balancer",
+ "openstack-types-network",
+ "openstack-types-object-store",
+ "openstack-types-placement",
+ "openstack-types-shared-file-system",
  "serde",
  "serde_json",
  "structable",
